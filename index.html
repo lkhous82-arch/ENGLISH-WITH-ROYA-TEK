@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b2433">
+<meta name="description" content="تعلم الإنجليزية مع ENGLISH WITH ROYA TEK: كلمات ونطق واختبارات تفاعلية.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>ENGLISH WITH ROYA TEK | مدرب النطق</title>
+<style>
+:root{--ink:#102d3b;--muted:#68808c;--line:#e4edf0;--paper:#f4f8fa;--teal:#0797a8;--teal2:#0e7490;--gold:#f6c95d;--white:#fff;--shadow:0 12px 32px #1237470d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Cairo",Tahoma,Arial,sans-serif}
+button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #21b7c8;outline-offset:3px}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{display:flex;align-items:center;gap:11px;font-weight:900}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(140deg,#11b5bd,#08718b);color:white;display:grid;place-items:center;font-size:21px}
+.brand small{display:block;color:var(--muted);font-size:11px;font-weight:700}.navtag{font-size:12px;color:var(--muted);font-weight:800}
+.hero{margin:24px auto 20px;border-radius:26px;padding:28px 30px;background:linear-gradient(120deg,#0b2433,#0d6678);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:270px;height:270px;border-radius:50%;background:#20c6c522;left:-75px;top:-120px}
+.hero-inner{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:24px}.eyebrow{display:inline-block;background:#ffffff20;border:1px solid #ffffff30;padding:5px 12px;border-radius:30px;font-size:12px;font-weight:800}
+h1{font-size:clamp(26px,4vw,39px);line-height:1.3;margin:10px 0 7px}.hero p{margin:0;color:#d9eef1;line-height:1.9;max-width:660px;font-size:14px}
+.hero-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.btn{border:0;border-radius:13px;padding:11px 17px;font-weight:900;font-size:13px;transition:.18s}.btn:hover{transform:translateY(-1px)}.primary{background:#fff;color:#08778b}.darkbtn{background:#123d4c;color:#fff}.tealbtn{background:var(--teal);color:white}.softbtn{background:#edf6f7;color:#146273;border:1px solid #d8ebee}.hero-count{min-width:125px;text-align:center;background:#ffffff14;border:1px solid #ffffff2a;border-radius:20px;padding:17px}.hero-count strong{display:block;font-size:36px}.hero-count span{font-size:12px;color:#d9eef1}
+.toolbar{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:18px 0;flex-wrap:wrap}.search{flex:1;min-width:220px;position:relative}.search input{width:100%;border:1px solid var(--line);border-radius:14px;padding:12px 42px 12px 14px;background:white;color:var(--ink)}
+.search:before{content:"⌕";position:absolute;right:15px;top:4px;font-size:25px;color:var(--muted)}.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.tools select{border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px;color:var(--ink)}
+.categories{display:flex;gap:8px;overflow:auto;padding:3px 1px 12px;scrollbar-width:thin}.cat{white-space:nowrap;border:1px solid var(--line);background:#fff;border-radius:30px;padding:10px 15px;font-size:13px;font-weight:900;color:#35515e}.cat.active{background:var(--ink);border-color:var(--ink);color:#fff}.cat span{margin-left:5px}
+.lessonhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:12px 0 14px}.lessonhead h2{font-size:17px;margin:0}.count{font-size:12px;color:var(--muted);font-weight:800}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px}.word{background:#fff;border:1px solid var(--line);border-radius:19px;padding:15px;box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:180px;transition:.2s}.word.playing{border-color:var(--teal);box-shadow:0 0 0 3px #0797a81b}.wordtop{display:flex;justify-content:space-between;align-items:center}.emoji{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:27px}.play{width:38px;height:38px;border:0;border-radius:50%;background:var(--ink);color:white;font-size:17px}.word h3{direction:ltr;text-align:right;font-size:20px;margin:15px 0 3px;font-family:Arial,sans-serif}.meaning{font-size:13px;font-weight:900}.ipa{direction:ltr;display:inline-block;background:#eff7f8;border:1px solid #e1eef0;color:#54727e;border-radius:7px;padding:2px 6px;font-size:11px;margin-top:7px}.wordfoot{margin-top:auto;padding-top:13px;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px}.fav{border:0;background:transparent;color:#9aaeb5;font-size:19px;padding:0}.fav.on{color:#e5a923}
+.empty{grid-column:1/-1;background:white;border:1px dashed #cbdde2;border-radius:18px;padding:35px;text-align:center;color:var(--muted)}
+.player{margin:20px 0;background:#fff;border:1px solid var(--line);border-radius:20px;padding:17px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.player strong{font-size:14px}.player small{display:block;color:var(--muted);margin-top:4px}.playercontrols{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.progress{height:6px;background:#e8f0f2;border-radius:20px;overflow:hidden;margin-top:12px}.bar{height:100%;background:linear-gradient(90deg,#0e7490,#20bdc1);width:0%;transition:width .2s}
+.footer{margin:30px 0 0;text-align:center;color:var(--muted);font-size:11px;padding:20px;border-top:1px solid var(--line)}
+.modalback{position:fixed;inset:0;background:#071e2bcc;z-index:30;display:none;align-items:center;justify-content:center;padding:16px}.modalback.show{display:flex}.modal{background:#fff;border-radius:22px;width:min(650px,100%);max-height:88vh;overflow:auto;padding:22px}.modalhead{display:flex;justify-content:space-between;align-items:center;gap:12px}.modalhead h2{font-size:18px;margin:0}.close{border:0;background:#eef4f5;border-radius:50%;width:35px;height:35px;font-size:18px}.script{direction:ltr;text-align:left;white-space:pre-wrap;background:#102d3b;color:#eaf7f8;border-radius:14px;padding:16px;font:13px/1.8 Arial,sans-serif;margin:15px 0}
+.quizquestion{font-size:23px;font-weight:900;text-align:center;direction:ltr;margin:24px 0}.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px}.answer{border:1px solid var(--line);border-radius:12px;padding:13px;background:#f8fbfc;font-weight:800}.answer.correct{background:#e8f7ee;border-color:#70c18d}.answer.wrong{background:#fff0ee;border-color:#e6a39b}.quizresult{text-align:center;font-weight:900;padding:18px}
+@media(max-width:950px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.wrap{padding:0 13px}.hero{padding:22px 18px}.hero-inner{align-items:flex-start}.hero-count{min-width:85px;padding:12px 8px}.hero-count strong{font-size:28px}.hero p{font-size:13px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.word{padding:12px;min-height:172px}.word h3{font-size:18px}.navtag{display:none}.toolbar{align-items:stretch}.tools{width:100%}.tools select{flex:1}.player{align-items:flex-start}.answers{grid-template-columns:1fr 1fr}}
+@media(max-width:390px){.hero-count{display:none}.btn{padding:10px 12px}.word{min-height:166px}.emoji{width:42px;height:42px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="top"><div class="wrap nav"><div class="brand"><div class="logo">S</div><div>ENGLISH WITH ROYA TEK<small>مدرب النطق الذكي</small></div></div><div class="navtag">تعلم • استمع • تدرب • أتقن</div></div></header>
+<div class="wrap">
+<section class="hero"><div class="hero-inner"><div><span class="eyebrow">🇺🇸 English pronunciation trainer</span><h1>تعلم .. اسمع .. <span style="color:#ffe28a">انطق!</span></h1><p>تعلم 70 كلمة إنجليزية أساسية مع المعنى العربي والنطق الصوتي الأمريكي. اختر فئة، استمع للكلمات، وتمرّن على حفظها.</p><div class="hero-actions"><button class="btn primary" id="playAll">▶ تشغيل الدرس</button><button class="btn darkbtn" id="stopAll">■ إيقاف الصوت</button><button class="btn darkbtn" id="openQuiz">اختبر نفسك ✦</button></div></div><div class="hero-count"><strong>70</strong><span>كلمة تعليمية</span></div></div></section>
+<div class="toolbar"><div class="search"><input id="search" type="search" placeholder="ابحث عن كلمة أو معناها بالعربية..." aria-label="بحث عن كلمة"></div><div class="tools"><select id="speed" aria-label="سرعة النطق"><option value=".72">بطيء</option><option value=".88" selected>عادي</option><option value="1">سريع</option></select><button class="btn softbtn" id="showFavorites">☆ المفضلة</button><button class="btn softbtn" id="openScript">📄 سكريبت الدرس</button></div></div>
+<nav class="categories" id="categories" aria-label="فئات الكلمات"></nav>
+<div class="lessonhead"><h2 id="lessonTitle">الحيوانات · Animals</h2><span class="count" id="wordCount"></span></div>
+<main class="cards" id="cards"></main>
+<section class="player"><div><strong id="nowWord">جاهز للتعلم؟</strong><small id="nowMeaning">اضغط على زر التشغيل لسماع النطق الأمريكي</small><div class="progress"><div class="bar" id="progress"></div></div></div><div class="playercontrols"><button class="btn softbtn" id="previous">السابق</button><button class="btn tealbtn" id="next">التالي</button><button class="btn darkbtn" id="repeat">إعادة النطق</button></div></section>
+</div>
+<section id="installHelp" class="player" style="display:block">
+<strong>📱 طريقة تثبيت التطبيق على الهاتف</strong>
+<small>افتح رابط التطبيق في Chrome ثم اضغط «تثبيت التطبيق» إن ظهر، أو من قائمة المتصفح اختر «إضافة إلى الشاشة الرئيسية». يلزم نشر ملفات التطبيق على موقع HTTPS أولاً.</small>
+</section>
+<footer class="footer">ENGLISH WITH ROYA TEK © 2026 · صُمم للتعلم والممارسة · الصوت يعتمد على الأصوات المتاحة في جهازك أو متصفحك</footer>
+
+<div class="modalback" id="scriptModal" role="dialog" aria-modal="true" aria-labelledby="scriptTitle"><div class="modal"><div class="modalhead"><h2 id="scriptTitle">سكريبت الفيديو التعليمي</h2><button class="close" data-close="scriptModal" aria-label="إغلاق">×</button></div><div class="script" id="scriptText"></div><button class="btn tealbtn" id="copyScript">نسخ السكريبت</button><span id="copyStatus" style="font-size:12px;color:#08778b;margin-right:8px" aria-live="polite"></span></div></div>
+<div class="modalback" id="quizModal" role="dialog" aria-modal="true" aria-labelledby="quizTitle"><div class="modal"><div class="modalhead"><h2 id="quizTitle">اختبر مفرداتك</h2><button class="close" data-close="quizModal" aria-label="إغلاق">×</button></div><div id="quizArea"></div></div></div>
+<script>
+const DATA = [{"id": "animals", "nameEn": "Animals", "nameAr": "الحيوانات", "icon": "🐾", "color": "#0ea5b8", "bg": "#e0f7fa", "words": [{"en": "Cat", "ar": "قطة", "ph": "/kæt/", "emoji": "🐱"}, {"en": "Dog", "ar": "كلب", "ph": "/dɔːɡ/", "emoji": "🐶"}, {"en": "Bird", "ar": "طائر", "ph": "/bɜːrd/", "emoji": "🐦"}, {"en": "Lion", "ar": "أسد", "ph": "/ˈlaɪ.ən/", "emoji": "🦁"}, {"en": "Fish", "ar": "سمكة", "ph": "/fɪʃ/", "emoji": "🐟"}, {"en": "Horse", "ar": "حصان", "ph": "/hɔːrs/", "emoji": "🐴"}, {"en": "Elephant", "ar": "فيل", "ph": "/ˈel.ə.fənt/", "emoji": "🐘"}, {"en": "Chicken", "ar": "دجاجة", "ph": "/ˈtʃɪk.ɪn/", "emoji": "🐔"}, {"en": "Bee", "ar": "نحلة", "ph": "/biː/", "emoji": "🐝"}, {"en": "Butterfly", "ar": "فراشة", "ph": "/ˈbʌt̬.ɚ.flaɪ/", "emoji": "🦋"}]}, {"id": "jobs", "nameEn": "Jobs", "nameAr": "المهن", "icon": "💼", "color": "#6366f1", "bg": "#eef2ff", "words": [{"en": "Teacher", "ar": "معلم", "ph": "/ˈtiː.tʃɚ/", "emoji": "🧑â🏫"}, {"en": "Doctor", "ar": "طبيب", "ph": "/ˈdɑːk.tɚ/", "emoji": "👨ââï¸"}, {"en": "Engineer", "ar": "مهندس", "ph": "/ˌen.dʒɪˈnɪɚ/", "emoji": "👷"}, {"en": "Farmer", "ar": "فلاح", "ph": "/ˈfɑːr.mɚ/", "emoji": "👨â🌾"}, {"en": "Driver", "ar": "سائق", "ph": "/ˈdraɪ.vɚ/", "emoji": "🚖"}, {"en": "Chef", "ar": "طباخ", "ph": "/ʃef/", "emoji": "👨â🍳"}, {"en": "Police", "ar": "شرطة", "ph": "/pəˈliːs/", "emoji": "👮"}, {"en": "Pilot", "ar": "طيار", "ph": "/ˈpaɪ.lət/", "emoji": "🧑ââï¸"}, {"en": "Student", "ar": "تلميذ", "ph": "/ˈstuː.dənt/", "emoji": "🧑â🎓"}, {"en": "Artist", "ar": "فنان", "ph": "/ˈɑːr.tɪst/", "emoji": "🎨"}]}, {"id": "clothes", "nameEn": "Clothes", "nameAr": "الملابس", "icon": "👚", "color": "#ec4899", "bg": "#fdf2f8", "words": [{"en": "Shirt", "ar": "قميص", "ph": "/ʃɜːrt/", "emoji": "👕"}, {"en": "Pants", "ar": "سروال", "ph": "/pænts/", "emoji": "👖"}, {"en": "Dress", "ar": "فستان", "ph": "/dres/", "emoji": "👗"}, {"en": "Shoes", "ar": "حذاء", "ph": "/ʃuːz/", "emoji": "👟"}, {"en": "Hat", "ar": "قبعة", "ph": "/hæt/", "emoji": "🧢"}, {"en": "Jacket", "ar": "سترة", "ph": "/ˈdʒæk.ɪt/", "emoji": "🧥"}, {"en": "Socks", "ar": "جوارب", "ph": "/sɑːks/", "emoji": "🧦"}, {"en": "Bag", "ar": "حقيبة", "ph": "/bæɡ/", "emoji": "👜"}, {"en": "Watch", "ar": "ساعة", "ph": "/wɑːtʃ/", "emoji": "⌚"}, {"en": "Glasses", "ar": "نظارات", "ph": "/ˈɡlæs.ɪz/", "emoji": "👓"}]}, {"id": "transport", "nameEn": "Transport", "nameAr": "المواصلات", "icon": "🚀", "color": "#f59e0b", "bg": "#fffbeb", "words": [{"en": "Car", "ar": "سيارة", "ph": "/kɑːr/", "emoji": "🚗"}, {"en": "Bus", "ar": "حافلة", "ph": "/bʌs/", "emoji": "🚌"}, {"en": "Plane", "ar": "طائرة", "ph": "/pleɪn/", "emoji": "✈️"}, {"en": "Ship", "ar": "سفينة", "ph": "/ʃɪp/", "emoji": "🚢"}, {"en": "Train", "ar": "قطار", "ph": "/treɪn/", "emoji": "🚆"}, {"en": "Bike", "ar": "دراجة", "ph": "/baɪk/", "emoji": "🚲"}, {"en": "Boat", "ar": "قارب", "ph": "/boʊt/", "emoji": "⛵"}, {"en": "Truck", "ar": "شاحنة", "ph": "/trʌk/", "emoji": "🚚"}, {"en": "Road", "ar": "طريق", "ph": "/roʊd/", "emoji": "🛣ï¸"}, {"en": "Airport", "ar": "مطار", "ph": "/ˈer.pɔːrt/", "emoji": "🛫"}]}, {"id": "weather", "nameEn": "Weather & Time", "nameAr": "الطقس والوقت", "icon": "⛅", "color": "#06b6d4", "bg": "#ecfeff", "words": [{"en": "Day", "ar": "يوم", "ph": "/deɪ/", "emoji": "☀️"}, {"en": "Night", "ar": "ليل", "ph": "/naɪt/", "emoji": "🌙"}, {"en": "Morning", "ar": "صباح", "ph": "/ˈmɔːr.nɪŋ/", "emoji": "🌄"}, {"en": "Rain", "ar": "مطر", "ph": "/reɪn/", "emoji": "🌧ï¸"}, {"en": "Snow", "ar": "ثلج", "ph": "/snoʊ/", "emoji": "❄️"}, {"en": "Wind", "ar": "رياح", "ph": "/wɪnd/", "emoji": "🌬ï¸"}, {"en": "Hot", "ar": "حار", "ph": "/hɑːt/", "emoji": "🥵"}, {"en": "Cold", "ar": "بارد", "ph": "/koʊld/", "emoji": "🥶"}, {"en": "Summer", "ar": "صيف", "ph": "/ˈsʌm.ɚ/", "emoji": "🏖ï¸"}, {"en": "Winter", "ar": "شتاء", "ph": "/ˈwɪn.tɚ/", "emoji": "⛄"}]}, {"id": "home", "nameEn": "Home & Family", "nameAr": "البيت والعائلة", "icon": "🏡", "color": "#10b981", "bg": "#ecfdf5", "words": [{"en": "Mother", "ar": "أم", "ph": "/ˈmʌð.ɚ/", "emoji": "👩"}, {"en": "Father", "ar": "أب", "ph": "/ˈfɑː.ðɚ/", "emoji": "👨"}, {"en": "Brother", "ar": "أخ", "ph": "/ˈbrʌð.ɚ/", "emoji": "👦"}, {"en": "Sister", "ar": "أخت", "ph": "/ˈsɪs.tɚ/", "emoji": "👧"}, {"en": "Baby", "ar": "طفل", "ph": "/ˈbeɪ.bi/", "emoji": "👶"}, {"en": "Kitchen", "ar": "مطبخ", "ph": "/ˈkɪtʃ.ɪn/", "emoji": "🍳"}, {"en": "Bedroom", "ar": "غرفة نوم", "ph": "/ˈbed.ruːm/", "emoji": "🛏ï¸"}, {"en": "Bathroom", "ar": "حمام", "ph": "/ˈbæθ.ruːm/", "emoji": "🚿"}, {"en": "Garden", "ar": "حديقة", "ph": "/ˈɡɑːr.dən/", "emoji": "🌳"}, {"en": "Family", "ar": "عائلة", "ph": "/ˈfæm.ə.li/", "emoji": "👨â👩â👧â👦"}]}, {"id": "opposites", "nameEn": "Opposites", "nameAr": "المتضادات", "icon": "⚖️", "color": "#8b5cf6", "bg": "#f5f3ff", "words": [{"en": "Fast", "ar": "سريع", "ph": "/fæst/", "emoji": "🚀"}, {"en": "Slow", "ar": "بطيء", "ph": "/sloʊ/", "emoji": "🐌"}, {"en": "Strong", "ar": "قوي", "ph": "/strɔːŋ/", "emoji": "💪"}, {"en": "Weak", "ar": "ضعيف", "ph": "/wiːk/", "emoji": "🍂"}, {"en": "New", "ar": "جديد", "ph": "/nuː/", "emoji": "🆕"}, {"en": "Old", "ar": "قديم", "ph": "/oʊld/", "emoji": "🏚ï¸"}, {"en": "Clean", "ar": "نظيف", "ph": "/kliːn/", "emoji": "✨"}, {"en": "Dirty", "ar": "متسخ", "ph": "/ˈdɝː.ti/", "emoji": "🧹"}, {"en": "Easy", "ar": "سهل", "ph": "/ˈiː.zi/", "emoji": "😊"}, {"en": "Hard", "ar": "صعب", "ph": "/hɑːrd/", "emoji": "🧗"}]}];
+const $ = id => document.getElementById(id);
+let category = DATA[0].id, current = 0, activeWord = null, autoPlay = false, autoTimer = null;
+let favorites = new Set(JSON.parse(localStorage.getItem('sea-favorites') || '[]'));
+let favoriteOnly = false, quiz = null, quizScore = 0, quizIndex = 0;
+const allWords = () => DATA.flatMap(c => c.words.map(w => ({...w, category:c.id, categoryAr:c.nameAr})));
+const selectedCategory = () => DATA.find(c => c.id === category);
+const visibleWords = () => (favoriteOnly ? allWords().filter(w=>favorites.has(w.en)) : selectedCategory().words.map(w=>({...w,category,categoryAr:selectedCategory().nameAr}))).filter(w => {
+ const q=$('search').value.trim().toLowerCase(); return !q || w.en.toLowerCase().includes(q) || w.ar.includes(q);
+});
+function renderCategories(){
+ $('categories').innerHTML = DATA.map(c=>`<button class="cat ${c.id===category?'active':''}" data-cat="${c.id}"><span>${c.icon}</span>${c.nameAr}</button>`).join('');
+}
+function renderCards(){
+ const words=visibleWords();
+ $('lessonTitle').textContent=favoriteOnly?'الكلمات المفضلة · Favorites':`${selectedCategory().nameAr} · ${selectedCategory().nameEn}`;
+ $('wordCount').textContent=`${words.length} كلمة`;
+ if(!words.length){$('cards').innerHTML='<div class="empty">لا توجد كلمات مطابقة. جرّب كلمة أخرى أو اختر فئة مختلفة.</div>';return}
+ $('cards').innerHTML=words.map((w,i)=>`<article class="word ${activeWord===w.en?'playing':''}"><div class="wordtop"><div class="emoji" style="background:${selectedCategory().bg}">${w.emoji}</div><button class="play" data-play="${escapeAttr(w.en)}" aria-label="استمع إلى ${escapeAttr(w.en)}">▶</button></div><h3>${escapeHtml(w.en)}</h3><div class="meaning">${escapeHtml(w.ar)}</div><span class="ipa">${escapeHtml(w.ph)}</span><div class="wordfoot"><span>استمع وكرر</span><button class="fav ${favorites.has(w.en)?'on':''}" data-fav="${escapeAttr(w.en)}" aria-label="إضافة ${escapeAttr(w.en)} للمفضلة">${favorites.has(w.en)?'★':'☆'}</button></div></article>`).join('');
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function escapeAttr(s){return escapeHtml(s);}
+function stopSpeech(){autoPlay=false;clearTimeout(autoTimer);if('speechSynthesis'in window) speechSynthesis.cancel();activeWord=null;updatePlayer();}
+function updatePlayer(){
+ const words=visibleWords(); const w=words[current];
+ $('nowWord').textContent=activeWord?`يُنطق الآن: ${activeWord}`:(w?`الكلمة التالية: ${w.en}`:'جاهز للتعلم؟');
+ $('nowMeaning').textContent=w?`${w.ar} · ${w.ph}`:'اضغط على زر التشغيل لسماع النطق الأمريكي';
+ $('progress').style.width=words.length?`${Math.min(100,(current+1)/words.length*100)}%`:'0%';
+}
+function speak(word,rate=Number($('speed').value),done){
+ if(!('speechSynthesis'in window)){alert('عذراً، متصفحك لا يدعم النطق الصوتي. جرّب فتح الملف في Chrome أو Edge.');if(done)done();return}
+ clearTimeout(autoTimer);speechSynthesis.cancel();activeWord=word;updatePlayer();renderCards();
+ const utter=new SpeechSynthesisUtterance(word);utter.lang='en-US';utter.rate=rate;utter.pitch=1;
+ const voices=speechSynthesis.getVoices();const voice=voices.find(v=>v.lang.toLowerCase()==='en-us')||voices.find(v=>v.lang.toLowerCase().startsWith('en-'));
+ if(voice)utter.voice=voice;
+ let finished=false;const finish=()=>{if(finished)return;finished=true;if(activeWord===word)activeWord=null;updatePlayer();renderCards();if(done)done()};
+ utter.onend=finish;utter.onerror=finish;speechSynthesis.speak(utter);
+ // Some mobile browsers fail to emit onend when backgrounded; keep the interface recoverable.
+ autoTimer=setTimeout(finish,6500);
+}
+function playCurrent(){const words=visibleWords();if(!words.length)return;current=Math.max(0,Math.min(current,words.length-1));speak(words[current].en)}
+function startAuto(){const words=visibleWords();if(!words.length)return;stopSpeech();autoPlay=true;current=0;const step=()=>{if(!autoPlay)return;const list=visibleWords();if(current>=list.length){stopSpeech();current=0;updatePlayer();return}const w=list[current];speak(w.en,Number($('speed').value),()=>{if(!autoPlay)return;current++;autoTimer=setTimeout(step,450)})};step()}
+function buildScript(){const c=selectedCategory();return `مرحباً بكم في ENGLISH WITH ROYA TEK\\nدرس اليوم: ${c.nameAr} - ${c.nameEn}\\n${'='.repeat(34)}\\n\\n`+c.words.map((w,i)=>`${i+1}. ${w.en} ${w.ph}\\nالمعنى: ${w.ar} ${w.emoji}\\nاستمع إلى النطق ثم كرر الكلمة مرتين.\\n`).join('\\n')+`\\n${'='.repeat(34)}\\nأحسنتم! كرروا الكلمات مرة أخرى لتثبيت النطق.\\nENGLISH WITH ROYA TEK`;}
+function showScript(){$('scriptText').textContent=buildScript();$('scriptModal').classList.add('show')}
+function toggleFavorite(word){favorites.has(word)?favorites.delete(word):favorites.add(word);localStorage.setItem('sea-favorites',JSON.stringify([...favorites]));renderCards()}
+function startQuiz(){
+ const pool=visibleWords().length>=4?visibleWords():allWords();
+ if(pool.length<4)return;
+ quiz=pool.slice().sort(()=>Math.random()-.5).slice(0,10);quizIndex=0;quizScore=0;renderQuiz();$('quizModal').classList.add('show');
+}
+function renderQuiz(){
+ if(quizIndex>=quiz.length){$('quizArea').innerHTML=`<div class="quizresult"><div style="font-size:42px">🏆</div><h3>انتهى الاختبار!</h3><p>نتيجتك: ${quizScore} من ${quiz.length}</p><button class="btn tealbtn" id="againQuiz">إعادة الاختبار</button></div>`;return}
+ const q=quiz[quizIndex],others=allWords().filter(w=>w.en!==q.en).sort(()=>Math.random()-.5).slice(0,3);
+ const opts=[q,...others].sort(()=>Math.random()-.5);
+ $('quizArea').innerHTML=`<div class="count">السؤال ${quizIndex+1} من ${quiz.length}</div><div class="quizquestion">${q.emoji} ${q.en}</div><p style="text-align:center;color:#68808c">ما معنى هذه الكلمة بالعربية؟</p><div class="answers">${opts.map(o=>`<button class="answer" data-answer="${escapeAttr(o.en)}">${escapeHtml(o.ar)}</button>`).join('')}</div><div id="quizFeedback" class="quizresult" aria-live="polite"></div>`;
+}
+$('categories').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;stopSpeech();category=b.dataset.cat;favoriteOnly=false;current=0;renderCategories();renderCards();updatePlayer()});
+$('cards').addEventListener('click',e=>{const p=e.target.closest('[data-play]'),f=e.target.closest('[data-fav]');if(p){stopSpeech();speak(p.dataset.play)}if(f)toggleFavorite(f.dataset.fav)});
+$('search').addEventListener('input',()=>{current=0;renderCards();updatePlayer()});
+$('playAll').addEventListener('click',startAuto);$('stopAll').addEventListener('click',stopSpeech);
+$('previous').addEventListener('click',()=>{const n=visibleWords();if(!n.length)return;stopSpeech();current=(current-1+n.length)%n.length;playCurrent()});
+$('next').addEventListener('click',()=>{const n=visibleWords();if(!n.length)return;stopSpeech();current=(current+1)%n.length;playCurrent()});
+$('repeat').addEventListener('click',()=>{stopSpeech();playCurrent()});
+$('showFavorites').addEventListener('click',()=>{stopSpeech();favoriteOnly=!favoriteOnly;$('showFavorites').textContent=favoriteOnly?'عرض كل الكلمات':'☆ المفضلة';current=0;renderCards();updatePlayer()});
+$('openScript').addEventListener('click',showScript);
+$('copyScript').addEventListener('click',async()=>{const text=$('scriptText').textContent;try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(text);else{const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove()}$('copyStatus').textContent='تم نسخ السكريبت بنجاح ✓'}catch(e){$('copyStatus').textContent='تعذر النسخ تلقائياً؛ يمكنك تحديد النص ونسخه.'}});
+$('openQuiz').addEventListener('click',startQuiz);
+$('quizArea').addEventListener('click',e=>{if(e.target.id==='againQuiz'){startQuiz();return}const b=e.target.closest('[data-answer]');if(!b||b.disabled)return;const q=quiz[quizIndex],correct=b.dataset.answer===q.en; if(correct)quizScore++;$('quizArea').querySelectorAll('[data-answer]').forEach(x=>{x.disabled=true;if(x.dataset.answer===q.en)x.classList.add('correct');else if(x===b)x.classList.add('wrong')});$('quizFeedback').textContent=correct?'إجابة صحيحة! أحسنت ✓':'ليست صحيحة، حاول تذكر المعنى.';setTimeout(()=>{quizIndex++;renderQuiz()},950)});
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>$(b.dataset.close).classList.remove('show')));
+document.querySelectorAll('.modalback').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('show')}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.modalback').forEach(m=>m.classList.remove('show'))});
+if('speechSynthesis'in window)speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices();
+renderCategories();renderCards();updatePlayer();
+</script>
+
+
+</body></html>
